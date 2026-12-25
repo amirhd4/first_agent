@@ -1,6 +1,6 @@
 import pytest
 
-from src.mcp_servers.web_search.server import _validate_search_request
+from mcp_servers.web_search.server import _validate_search_request
 
 
 def test_search_request_trims_query_and_accepts_default_limit():
