@@ -375,6 +375,7 @@ dependencies = [
     { name = "mcp", extra = ["cli"] },
     { name = "openai-agents" },
     { name = "psutil" },
+    { name = "python-dotenv" },
 ]
 
 [package.metadata]
@@ -383,6 +384,7 @@ requires-dist = [
     { name = "mcp", extras = ["cli"], specifier = "==2.3.0" },
     { name = "openai-agents", specifier = ">=0.23.1" },
     { name = "psutil", specifier = ">=7.2.2" },
+    { name = "python-dotenv", specifier = ">=1.2.4" },
 ]
 
 [[package]]
